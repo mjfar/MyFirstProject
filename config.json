@@ -1,0 +1,124 @@
+{
+  "site": {
+    "name": "ELEGANCE",
+    "tagline": "Premium Men's Suits | Tailored for You",
+    "description": "ELEGANCE - Premium men's suits crafted for the modern gentleman. Discover timeless style and impeccable tailoring.",
+    "url": "https://elegance-suits.com",
+    "logo": "ELEGANCE",
+    "favicon": "E"
+  },
+  "brand": {
+    "primaryColor": "#1a1a1a",
+    "accentColor": "#d4af37",
+    "fontFamily": "Segoe UI, Roboto, Helvetica Neue, sans-serif",
+    "founded": 1985,
+    "tagline": "Timeless Elegance"
+  },
+  "contact": {
+    "email": "info@elegance-suits.com",
+    "phone": "+1 (212) 555-1234",
+    "address": "123 Fashion Avenue, New York, NY 10001",
+    "hours": {
+      "monday": "10:00 AM - 6:00 PM",
+      "tuesday": "10:00 AM - 6:00 PM",
+      "wednesday": "10:00 AM - 6:00 PM",
+      "thursday": "10:00 AM - 6:00 PM",
+      "friday": "10:00 AM - 6:00 PM",
+      "saturday": "11:00 AM - 5:00 PM",
+      "sunday": "Closed"
+    }
+  },
+  "social": {
+    "instagram": "https://instagram.com/elegancesuits",
+    "facebook": "https://facebook.com/elegancesuits",
+    "linkedin": "https://linkedin.com/company/elegancesuits",
+    "twitter": "https://twitter.com/elegancesuits"
+  },
+  "images": {
+    "unsplash": {
+      "hero": "https://images.unsplash.com/photo-1591047990573-74dbba515c5c?w=1200&h=600&fit=crop",
+      "businessEssentials": "https://images.unsplash.com/photo-1598818903177-b5db4efc5a5b?w=500&h=600&fit=crop",
+      "designerLine": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop",
+      "formalWear": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=500&h=600&fit=crop",
+      "about": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=600&fit=crop"
+    }
+  },
+  "features": [
+    {
+      "title": "Premium Fabrics",
+      "description": "100% Italian wool, sourced from the finest mills"
+    },
+    {
+      "title": "Expert Tailoring",
+      "description": "Hand-finished seams and custom fit options"
+    },
+    {
+      "title": "Lifetime Warranty",
+      "description": "We stand behind every stitch with our guarantee"
+    },
+    {
+      "title": "Fast Shipping",
+      "description": "Free delivery on orders over $500"
+    }
+  ],
+  "collections": [
+    {
+      "id": "business",
+      "name": "Business Essentials",
+      "description": "Timeless two-piece suits perfect for the office. Navigate boardrooms with confidence.",
+      "image": "https://images.unsplash.com/photo-1598818903177-b5db4efc5a5b?w=500&h=600&fit=crop"
+    },
+    {
+      "id": "designer",
+      "name": "Designer Line",
+      "description": "Contemporary cuts and bold patterns. Make a statement at every event.",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=600&fit=crop"
+    },
+    {
+      "id": "formal",
+      "name": "Formal Wear",
+      "description": "Tuxedos and evening wear for your most important occasions.",
+      "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=500&h=600&fit=crop"
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "The fit is immaculate. I've never felt more confident walking into a meeting.",
+      "author": "James T.",
+      "title": "CEO"
+    },
+    {
+      "text": "Outstanding quality and the customer service team is incredibly helpful with customizations.",
+      "author": "Michael R.",
+      "title": "Attorney"
+    },
+    {
+      "text": "Worth every penny. These suits have become my go-to for every important occasion.",
+      "author": "David L.",
+      "title": "Entrepreneur"
+    }
+  ],
+  "seo": {
+    "keywords": "mens suits, tailored suits, premium suits, formal wear, business suits, designer suits",
+    "author": "ELEGANCE",
+    "robots": "index, follow",
+    "language": "en-US"
+  },
+  "performance": {
+    "enableLazyLoading": true,
+    "enableCaching": true,
+    "minifyCss": true,
+    "minifyJs": true,
+    "targetLoadTime": "2s",
+    "targetLighthouseScore": 90
+  },
+  "accessibility": {
+    "wcagLevel": "AA",
+    "minimumContrastRatio": 4.5,
+    "focusIndicatorVisible": true,
+    "keyboardNavigable": true,
+    "screenReaderSupport": true
+  },
+  "version": "1.0.0",
+  "lastUpdated": "2026-06-14T05:02:06.162Z"
+}

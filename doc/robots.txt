@@ -1,0 +1,54 @@
+# robots.txt - Search Engine Instructions
+# For ELEGANCE Landing Page
+
+# Default rules for all bots
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.pdf$
+Disallow: /temp/
+
+# Allow specific bots
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://elegance-suits.com/sitemap.xml
+
+# Meta tags in HTML provide additional instructions:
+# - robots: index, follow
+# - googlebot: index, follow
+# - bingbot: index, follow
+
+# Image crawling allowed
+# Video crawling allowed
+# Mobile crawling allowed
+
+# Query parameters to ignore
+# None specified - all parameters are crawlable
+
+# Specific bot rules
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: MJ12bot
+Allow: /
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Contact for issues
+# Contact: https://elegance-suits.com/#contact
